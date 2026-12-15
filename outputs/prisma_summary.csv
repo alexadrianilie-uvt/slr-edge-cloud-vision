@@ -1,0 +1,8 @@
+"Step","Count","Notes"
+"Identification: Initial records (Scopus + WoS)",979,"741 Scopus + 238 WoS (2020-2024, English)"
+"Identification: Refined search records",596,"501 Scopus + 95 WoS (title-anchored offloading/split; excl. VEC/UAV/IIoT)"
+"Deduplication: Duplicates removed",89,"Removed prior to Rayyan screening"
+"Screening: Unique records screened",507,"Screened in Rayyan"
+"Screening: Records excluded",476,"Excluded by scope/relevance criteria"
+"Included: Final core studies analyzed",31,"Core studies retained + DOI re-queried in Scopus"
+"References: Cited references in core corpus",913,"Total cited references preserved across core corpus"
