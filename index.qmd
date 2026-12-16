@@ -1,0 +1,13 @@
+---
+title: "Adaptive Edge-to-Cloud Computation Offloading for Computer Vision"
+---
+
+Systematic literature review (2020–2024) on adaptive edge-to-cloud computation offloading for computer vision tasks, built on **Scopus** and **Web of Science** records (**31 core studies**, **913 cited references**).
+
+![Graphical Abstract](figs/graphical_abstract.png)
+
+## Key Highlights
+
+* **Scope:** Edge computing, split/task offloading, latency vs. energy trade-offs, and reinforcement learning for computer vision workloads.
+* **Pipeline:** Reproducible R scripts (`00`–`03`) exporting clean CSV summaries and high-resolution figures.
+* **Documentation:** Multi-page Quarto website rendered into `docs/` for GitHub Pages.

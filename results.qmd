@@ -1,0 +1,51 @@
+---
+title: "Synthesis & Conceptual Maps"
+---
+
+## Sources & Citations
+
+```{r}
+if (file.exists("outputs/bradford_law_analysis.csv")) {
+  brad_df <- read.csv("outputs/bradford_law_analysis.csv", stringsAsFactors = FALSE)
+  knitr::kable(head(brad_df, 15), row.names = FALSE)
+}
+```
+
+```{r}
+#| echo: false
+if (file.exists("figs/r_bradford_law.png")) {
+  knitr::include_graphics("figs/r_bradford_law.png")
+}
+```
+
+```{r}
+if (file.exists("outputs/top_global_citations.csv")) {
+  tc_df <- read.csv("outputs/top_global_citations.csv", stringsAsFactors = FALSE)
+  knitr::kable(tc_df, row.names = FALSE)
+}
+```
+
+## Thematic Map & Factorial Structure (MCA)
+
+```{r}
+#| echo: false
+if (file.exists("figs/r_thematic_map.png")) {
+  knitr::include_graphics("figs/r_thematic_map.png")
+}
+```
+
+```{r}
+#| echo: false
+if (file.exists("figs/r_conceptual_structure_map.png")) {
+  knitr::include_graphics("figs/r_conceptual_structure_map.png")
+}
+```
+
+## Affiliations & Networks
+
+```{r}
+#| echo: false
+if (file.exists("figs/r_affiliations_over_time.png")) {
+  knitr::include_graphics("figs/r_affiliations_over_time.png")
+}
+```

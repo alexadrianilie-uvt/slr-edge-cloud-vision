@@ -1,0 +1,24 @@
+---
+title: "Methodology & PRISMA Flow"
+---
+
+## Search Strategy & Screening
+
+Records were retrieved from **Scopus** and **Web of Science** for the **2020–2024** window, deduplicated, screened in Rayyan, and refined to **31 core studies** (913 cited references).
+
+```{r}
+#| label: tbl-prisma
+#| tbl-cap: "PRISMA selection summary across identification, screening, and inclusion stages."
+if (file.exists("outputs/prisma_summary.csv")) {
+  prisma_df <- read.csv("outputs/prisma_summary.csv", stringsAsFactors = FALSE)
+  knitr::kable(prisma_df)
+}
+```
+```{r}
+#| label: fig-prisma-flow
+#| fig-cap: "PRISMA selection flow diagram for the 2020–2024 corpus."
+#| echo: false
+if (file.exists("figs/prisma_flowdiagram.png")) {
+  knitr::include_graphics("figs/prisma_flowdiagram.png")
+}
+```

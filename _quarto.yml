@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Adaptive Edge-to-Cloud Offloading for Computer Vision (SLR)"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Overview
+      - href: methodology.qmd
+        text: Methodology & PRISMA
+      - href: results.qmd
+        text: Synthesis & Maps
+      - href: reproducibility.qmd
+        text: Reproducibility
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: true

@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "results.html",
+    "href": "results.html",
+    "title": "Synthesis & Conceptual Maps",
+    "section": "",
+    "text": "Code\nif (file.exists(\"outputs/bradford_law_analysis.csv\")) {\n  brad_df &lt;- read.csv(\"outputs/bradford_law_analysis.csv\", stringsAsFactors = FALSE)\n  knitr::kable(head(brad_df, 15), row.names = FALSE)\n}\n\n\n\n\n\n\n\n\n\n\n\n\nSO\nRank\nFreq\ncumFreq\nZone\n\n\n\n\nLECTURE NOTES IN COMPUTER SCIENCE (INCLUDING SUBSERIES LECTURE NOTES IN ARTIFICIAL INTELLIGENCE AND LECTURE NOTES IN BIOINFORMATICS)\n1\n3\n3\nZone 1\n\n\nCOMPUTER NETWORKS\n2\n2\n5\nZone 1\n\n\nLECTURE NOTES OF THE INSTITUTE FOR COMPUTER SCIENCES, SOCIAL-INFORMATICS AND TELECOMMUNICATIONS ENGINEERING, LNICST\n3\n2\n7\nZone 1\n\n\n2021 IEEE INTERNATIONAL MEDITERRANEAN CONFERENCE ON COMMUNICATIONS AND NETWORKING, MEDITCOM 2021\n4\n1\n8\nZone 1\n\n\n2024 IEEE INTERNATIONAL CONFERENCE ON MULTIMEDIA AND EXPO WORKSHOPS, ICMEW 2024\n5\n1\n9\nZone 1\n\n\nACM COMPUTING SURVEYS\n6\n1\n10\nZone 1\n\n\nACM INTERNATIONAL CONFERENCE PROCEEDING SERIES\n7\n1\n11\nZone 1\n\n\nCOMMUNICATIONS IN COMPUTER AND INFORMATION SCIENCE\n8\n1\n12\nZone 2\n\n\nDISTRIBUTEDML 2022 - PROCEEDINGS OF THE 3RD INTERNATIONAL WORKSHOP ON DISTRIBUTED MACHINE LEARNING, PART OF CONEXT 2022\n9\n1\n13\nZone 2\n\n\nEMDL 2020 - PROCEEDINGS OF THE 2020 4TH INTERNATIONAL WORKSHOP ON EMBEDDED AND MOBILE DEEP LEARNING, PART OF MOBICOM 2020\n10\n1\n14\nZone 2\n\n\nIEEE ACCESS\n11\n1\n15\nZone 2\n\n\nIEEE COMPUTER SOCIETY CONFERENCE ON COMPUTER VISION AND PATTERN RECOGNITION WORKSHOPS\n12\n1\n16\nZone 2\n\n\nIEEE INFORMATION TECHNOLOGY, NETWORKING, ELECTRONIC AND AUTOMATION CONTROL CONFERENCE, ITNEC 2021\n13\n1\n17\nZone 2\n\n\nIEEE INTERNATIONAL CONFERENCE ON COMMUNICATIONS\n14\n1\n18\nZone 2\n\n\nINFORMATION SCIENCES\n15\n1\n19\nZone 2\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nif (file.exists(\"outputs/top_global_citations.csv\")) {\n  tc_df &lt;- read.csv(\"outputs/top_global_citations.csv\", stringsAsFactors = FALSE)\n  knitr::kable(tc_df, row.names = FALSE)\n}\n\n\n\n\n\n\n\n\n\n\n\n\n\nAU\nTI\nSO\nPY\nDI\nTC_num\n\n\n\n\nMATSUBARA Y;LEVORATO M;RESTUCCIA F\nSPLIT COMPUTING AND EARLY EXITING FOR DEEP LEARNING APPLICATIONS: SURVEY AND RESEARCH CHALLENGES\nACM COMPUTING SURVEYS\n2023\n10.1145/3527155\n280\n\n\nTONG Z;DENG X;YE F;BASODI S;XIAO X;PAN Y\nADAPTIVE COMPUTATION OFFLOADING AND RESOURCE ALLOCATION STRATEGY IN A MOBILE EDGE COMPUTING ENVIRONMENT\nINFORMATION SCIENCES\n2020\n10.1016/j.ins.2020.05.057\n125\n\n\nHU C;LI B\nDISTRIBUTED INFERENCE WITH DEEP LEARNING MODELS ACROSS HETEROGENEOUS EDGE DEVICES\nPROCEEDINGS - IEEE INFOCOM\n2022\n10.1109/INFOCOM48880.2022.9796896\n100\n\n\nAGHAPOUR Z;SHARIFIAN S;TAHERI H\nTASK OFFLOADING AND RESOURCE ALLOCATION ALGORITHM BASED ON DEEP REINFORCEMENT LEARNING FOR DISTRIBUTED AI EXECUTION TASKS IN IOT EDGE COMPUTING ENVIRONMENTS\nCOMPUTER NETWORKS\n2023\n10.1016/j.comnet.2023.109577\n89\n\n\nMATSUBARA Y;CALLEGARO D;SINGH S;LEVORATO M;RESTUCCIA F\nBOTTLEFIT: LEARNING COMPRESSED REPRESENTATIONS IN DEEP NEURAL NETWORKS FOR EFFECTIVE AND EFFICIENT SPLIT COMPUTING\nPROCEEDINGS - 2022 IEEE 23RD INTERNATIONAL SYMPOSIUM ON A WORLD OF WIRELESS, MOBILE AND MULTIMEDIA NETWORKS, WOWMOM 2022\n2022\n10.1109/WoWMoM54355.2022.00032\n56\n\n\nKHAN I;TAO X;SHAFIQUR RAHMAN GM;REHMAN WU;SALAM T\nADVANCED ENERGY-EFFICIENT COMPUTATION OFFLOADING USING DEEP REINFORCEMENT LEARNING IN MTC EDGE COMPUTING\nIEEE ACCESS\n2020\n10.1109/ACCESS.2020.2991057\n42\n\n\nMATSUBARA Y;LEVORATO M\nSPLIT COMPUTING FOR COMPLEX OBJECT DETECTORS: CHALLENGES AND PRELIMINARY RESULTS\nEMDL 2020 - PROCEEDINGS OF THE 2020 4TH INTERNATIONAL WORKSHOP ON EMBEDDED AND MOBILE DEEP LEARNING, PART OF MOBICOM 2020\n2020\n10.1145/3410338.3412338\n27\n\n\nGUO Y;XU X;XIAO F\nMADRLOM: A COMPUTATION OFFLOADING MECHANISM FOR SOFTWARE-DEFINED CLOUD-EDGE COMPUTING POWER NETWORK\nCOMPUTER NETWORKS\n2024\n10.1016/j.comnet.2024.110352\n24\n\n\nLI X;QIN Y;ZHOU H;ZHANG Z\nAN INTELLIGENT COLLABORATIVE INFERENCE APPROACH OF SERVICE PARTITIONING AND TASK OFFLOADING FOR DEEP LEARNING BASED SERVICE IN MOBILE EDGE COMPUTING NETWORKS\nTRANSACTIONS ON EMERGING TELECOMMUNICATIONS TECHNOLOGIES\n2021\n10.1002/ett.4263\n23\n\n\nHAO Y;JIANG Y;HOSSAIN MS;ALHAMID MF;AMIN SU\nLEARNING FOR SMART EDGE: COGNITIVE LEARNING-BASED COMPUTATION OFFLOADING\nMOBILE NETWORKS AND APPLICATIONS\n2020\n10.1007/s11036-018-1119-7\n17"
+  },
+  {
+    "objectID": "results.html#sources-citations",
+    "href": "results.html#sources-citations",
+    "title": "Synthesis & Conceptual Maps",
+    "section": "",
+    "text": "Code\nif (file.exists(\"outputs/bradford_law_analysis.csv\")) {\n  brad_df &lt;- read.csv(\"outputs/bradford_law_analysis.csv\", stringsAsFactors = FALSE)\n  knitr::kable(head(brad_df, 15), row.names = FALSE)\n}\n\n\n\n\n\n\n\n\n\n\n\n\nSO\nRank\nFreq\ncumFreq\nZone\n\n\n\n\nLECTURE NOTES IN COMPUTER SCIENCE (INCLUDING SUBSERIES LECTURE NOTES IN ARTIFICIAL INTELLIGENCE AND LECTURE NOTES IN BIOINFORMATICS)\n1\n3\n3\nZone 1\n\n\nCOMPUTER NETWORKS\n2\n2\n5\nZone 1\n\n\nLECTURE NOTES OF THE INSTITUTE FOR COMPUTER SCIENCES, SOCIAL-INFORMATICS AND TELECOMMUNICATIONS ENGINEERING, LNICST\n3\n2\n7\nZone 1\n\n\n2021 IEEE INTERNATIONAL MEDITERRANEAN CONFERENCE ON COMMUNICATIONS AND NETWORKING, MEDITCOM 2021\n4\n1\n8\nZone 1\n\n\n2024 IEEE INTERNATIONAL CONFERENCE ON MULTIMEDIA AND EXPO WORKSHOPS, ICMEW 2024\n5\n1\n9\nZone 1\n\n\nACM COMPUTING SURVEYS\n6\n1\n10\nZone 1\n\n\nACM INTERNATIONAL CONFERENCE PROCEEDING SERIES\n7\n1\n11\nZone 1\n\n\nCOMMUNICATIONS IN COMPUTER AND INFORMATION SCIENCE\n8\n1\n12\nZone 2\n\n\nDISTRIBUTEDML 2022 - PROCEEDINGS OF THE 3RD INTERNATIONAL WORKSHOP ON DISTRIBUTED MACHINE LEARNING, PART OF CONEXT 2022\n9\n1\n13\nZone 2\n\n\nEMDL 2020 - PROCEEDINGS OF THE 2020 4TH INTERNATIONAL WORKSHOP ON EMBEDDED AND MOBILE DEEP LEARNING, PART OF MOBICOM 2020\n10\n1\n14\nZone 2\n\n\nIEEE ACCESS\n11\n1\n15\nZone 2\n\n\nIEEE COMPUTER SOCIETY CONFERENCE ON COMPUTER VISION AND PATTERN RECOGNITION WORKSHOPS\n12\n1\n16\nZone 2\n\n\nIEEE INFORMATION TECHNOLOGY, NETWORKING, ELECTRONIC AND AUTOMATION CONTROL CONFERENCE, ITNEC 2021\n13\n1\n17\nZone 2\n\n\nIEEE INTERNATIONAL CONFERENCE ON COMMUNICATIONS\n14\n1\n18\nZone 2\n\n\nINFORMATION SCIENCES\n15\n1\n19\nZone 2\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nif (file.exists(\"outputs/top_global_citations.csv\")) {\n  tc_df &lt;- read.csv(\"outputs/top_global_citations.csv\", stringsAsFactors = FALSE)\n  knitr::kable(tc_df, row.names = FALSE)\n}\n\n\n\n\n\n\n\n\n\n\n\n\n\nAU\nTI\nSO\nPY\nDI\nTC_num\n\n\n\n\nMATSUBARA Y;LEVORATO M;RESTUCCIA F\nSPLIT COMPUTING AND EARLY EXITING FOR DEEP LEARNING APPLICATIONS: SURVEY AND RESEARCH CHALLENGES\nACM COMPUTING SURVEYS\n2023\n10.1145/3527155\n280\n\n\nTONG Z;DENG X;YE F;BASODI S;XIAO X;PAN Y\nADAPTIVE COMPUTATION OFFLOADING AND RESOURCE ALLOCATION STRATEGY IN A MOBILE EDGE COMPUTING ENVIRONMENT\nINFORMATION SCIENCES\n2020\n10.1016/j.ins.2020.05.057\n125\n\n\nHU C;LI B\nDISTRIBUTED INFERENCE WITH DEEP LEARNING MODELS ACROSS HETEROGENEOUS EDGE DEVICES\nPROCEEDINGS - IEEE INFOCOM\n2022\n10.1109/INFOCOM48880.2022.9796896\n100\n\n\nAGHAPOUR Z;SHARIFIAN S;TAHERI H\nTASK OFFLOADING AND RESOURCE ALLOCATION ALGORITHM BASED ON DEEP REINFORCEMENT LEARNING FOR DISTRIBUTED AI EXECUTION TASKS IN IOT EDGE COMPUTING ENVIRONMENTS\nCOMPUTER NETWORKS\n2023\n10.1016/j.comnet.2023.109577\n89\n\n\nMATSUBARA Y;CALLEGARO D;SINGH S;LEVORATO M;RESTUCCIA F\nBOTTLEFIT: LEARNING COMPRESSED REPRESENTATIONS IN DEEP NEURAL NETWORKS FOR EFFECTIVE AND EFFICIENT SPLIT COMPUTING\nPROCEEDINGS - 2022 IEEE 23RD INTERNATIONAL SYMPOSIUM ON A WORLD OF WIRELESS, MOBILE AND MULTIMEDIA NETWORKS, WOWMOM 2022\n2022\n10.1109/WoWMoM54355.2022.00032\n56\n\n\nKHAN I;TAO X;SHAFIQUR RAHMAN GM;REHMAN WU;SALAM T\nADVANCED ENERGY-EFFICIENT COMPUTATION OFFLOADING USING DEEP REINFORCEMENT LEARNING IN MTC EDGE COMPUTING\nIEEE ACCESS\n2020\n10.1109/ACCESS.2020.2991057\n42\n\n\nMATSUBARA Y;LEVORATO M\nSPLIT COMPUTING FOR COMPLEX OBJECT DETECTORS: CHALLENGES AND PRELIMINARY RESULTS\nEMDL 2020 - PROCEEDINGS OF THE 2020 4TH INTERNATIONAL WORKSHOP ON EMBEDDED AND MOBILE DEEP LEARNING, PART OF MOBICOM 2020\n2020\n10.1145/3410338.3412338\n27\n\n\nGUO Y;XU X;XIAO F\nMADRLOM: A COMPUTATION OFFLOADING MECHANISM FOR SOFTWARE-DEFINED CLOUD-EDGE COMPUTING POWER NETWORK\nCOMPUTER NETWORKS\n2024\n10.1016/j.comnet.2024.110352\n24\n\n\nLI X;QIN Y;ZHOU H;ZHANG Z\nAN INTELLIGENT COLLABORATIVE INFERENCE APPROACH OF SERVICE PARTITIONING AND TASK OFFLOADING FOR DEEP LEARNING BASED SERVICE IN MOBILE EDGE COMPUTING NETWORKS\nTRANSACTIONS ON EMERGING TELECOMMUNICATIONS TECHNOLOGIES\n2021\n10.1002/ett.4263\n23\n\n\nHAO Y;JIANG Y;HOSSAIN MS;ALHAMID MF;AMIN SU\nLEARNING FOR SMART EDGE: COGNITIVE LEARNING-BASED COMPUTATION OFFLOADING\nMOBILE NETWORKS AND APPLICATIONS\n2020\n10.1007/s11036-018-1119-7\n17"
+  },
+  {
+    "objectID": "results.html#thematic-map-factorial-structure-mca",
+    "href": "results.html#thematic-map-factorial-structure-mca",
+    "title": "Synthesis & Conceptual Maps",
+    "section": "Thematic Map & Factorial Structure (MCA)",
+    "text": "Thematic Map & Factorial Structure (MCA)"
+  },
+  {
+    "objectID": "results.html#affiliations-networks",
+    "href": "results.html#affiliations-networks",
+    "title": "Synthesis & Conceptual Maps",
+    "section": "Affiliations & Networks",
+    "text": "Affiliations & Networks"
+  },
+  {
+    "objectID": "methodology.html",
+    "href": "methodology.html",
+    "title": "Methodology & PRISMA Flow",
+    "section": "",
+    "text": "Records were retrieved from Scopus and Web of Science for the 2020–2024 window, deduplicated, screened in Rayyan, and refined to 31 core studies (913 cited references).\n\n\nCode\nif (file.exists(\"outputs/prisma_summary.csv\")) {\n  prisma_df &lt;- read.csv(\"outputs/prisma_summary.csv\", stringsAsFactors = FALSE)\n  knitr::kable(prisma_df)\n}\n\n\n\n\nTable 1: PRISMA selection summary across identification, screening, and inclusion stages.\n\n\n\n\n\n\n\n\n\n\n\nStep\nCount\nNotes\n\n\n\n\nIdentification: Initial records (Scopus + WoS)\n979\n741 Scopus + 238 WoS (2020-2024, English)\n\n\nIdentification: Refined search records\n596\n501 Scopus + 95 WoS (title-anchored offloading/split; excl. VEC/UAV/IIoT)\n\n\nDeduplication: Duplicates removed\n89\nRemoved prior to Rayyan screening\n\n\nScreening: Unique records screened\n507\nScreened in Rayyan\n\n\nScreening: Records excluded\n476\nExcluded by scope/relevance criteria\n\n\nIncluded: Final core studies analyzed\n31\nCore studies retained + DOI re-queried in Scopus\n\n\nReferences: Cited references in core corpus\n913\nTotal cited references preserved across core corpus\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFigure 1: PRISMA selection flow diagram for the 2020–2024 corpus."
+  },
+  {
+    "objectID": "methodology.html#search-strategy-screening",
+    "href": "methodology.html#search-strategy-screening",
+    "title": "Methodology & PRISMA Flow",
+    "section": "",
+    "text": "Records were retrieved from Scopus and Web of Science for the 2020–2024 window, deduplicated, screened in Rayyan, and refined to 31 core studies (913 cited references).\n\n\nCode\nif (file.exists(\"outputs/prisma_summary.csv\")) {\n  prisma_df &lt;- read.csv(\"outputs/prisma_summary.csv\", stringsAsFactors = FALSE)\n  knitr::kable(prisma_df)\n}\n\n\n\n\nTable 1: PRISMA selection summary across identification, screening, and inclusion stages.\n\n\n\n\n\n\n\n\n\n\n\nStep\nCount\nNotes\n\n\n\n\nIdentification: Initial records (Scopus + WoS)\n979\n741 Scopus + 238 WoS (2020-2024, English)\n\n\nIdentification: Refined search records\n596\n501 Scopus + 95 WoS (title-anchored offloading/split; excl. VEC/UAV/IIoT)\n\n\nDeduplication: Duplicates removed\n89\nRemoved prior to Rayyan screening\n\n\nScreening: Unique records screened\n507\nScreened in Rayyan\n\n\nScreening: Records excluded\n476\nExcluded by scope/relevance criteria\n\n\nIncluded: Final core studies analyzed\n31\nCore studies retained + DOI re-queried in Scopus\n\n\nReferences: Cited references in core corpus\n913\nTotal cited references preserved across core corpus\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nFigure 1: PRISMA selection flow diagram for the 2020–2024 corpus."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Adaptive Edge-to-Cloud Computation Offloading for Computer Vision",
+    "section": "",
+    "text": "Systematic literature review (2020–2024) on adaptive edge-to-cloud computation offloading for computer vision tasks, built on Scopus and Web of Science records (31 core studies, 913 cited references)."
+  },
+  {
+    "objectID": "index.html#key-highlights",
+    "href": "index.html#key-highlights",
+    "title": "Adaptive Edge-to-Cloud Computation Offloading for Computer Vision",
+    "section": "Key Highlights",
+    "text": "Key Highlights\n\nScope: Edge computing, split/task offloading, latency vs. energy trade-offs, and reinforcement learning for computer vision workloads.\nPipeline: Reproducible R scripts (00–03) exporting clean CSV summaries and high-resolution figures.\nDocumentation: Multi-page Quarto website rendered into docs/ for GitHub Pages."
+  },
+  {
+    "objectID": "reproducibility.html",
+    "href": "reproducibility.html",
+    "title": "Reproducibility",
+    "section": "",
+    "text": "Run the R scripts in sequence from the repository root directory:\nsource(\"scripts/00_setup_env.R\")\nsource(\"scripts/01_data_and_overview.R\")\nsource(\"scripts/02_sources_and_synthesis.R\")\nsource(\"scripts/03_prisma_flow.R\")"
+  },
+  {
+    "objectID": "reproducibility.html#execution-order",
+    "href": "reproducibility.html#execution-order",
+    "title": "Reproducibility",
+    "section": "",
+    "text": "Run the R scripts in sequence from the repository root directory:\nsource(\"scripts/00_setup_env.R\")\nsource(\"scripts/01_data_and_overview.R\")\nsource(\"scripts/02_sources_and_synthesis.R\")\nsource(\"scripts/03_prisma_flow.R\")"
+  }
+]

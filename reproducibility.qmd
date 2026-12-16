@@ -1,0 +1,14 @@
+---
+title: "Reproducibility"
+---
+
+## Execution Order
+
+Run the R scripts in sequence from the repository root directory:
+
+```r
+source("scripts/00_setup_env.R")
+source("scripts/01_data_and_overview.R")
+source("scripts/02_sources_and_synthesis.R")
+source("scripts/03_prisma_flow.R")
+```
